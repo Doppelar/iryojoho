@@ -4,7 +4,7 @@ const youtube = id => 'https://www.youtube.com/watch?v=' + id;
 const suppliedVideo = 'https://www.youtube.com/live/odHVwYbPfd8?si=O4TPR2M_mW8m8u3n';
 const themes = [
   '診療報酬・病院経営', '医療保険・医療費助成', '医薬品・薬価・創薬', '地域医療・医師不足',
-  '医療DX・AI', '介護', '少子化・周産期医療', '難病', '災害医療', 'B型肝炎被害者救済'
+  '医療DX・AI', '介護', '少子化・周産期医療', '難病', '災害医療', 'B型肝炎被害者救済', '歯科・再生医療'
 ];
 const sources = [
   ['衆議院 審議中継','https://www.shugiintv.go.jp/jp/'],
@@ -41,6 +41,15 @@ const questions = [
     summary:'診療報酬による消費税負担の補填に施設間で差が生じる点を質問。医療機関へのサイバー攻撃対策、介護・障害福祉の報酬、高齢者の負担も取り上げた。',
     note:'政党の公開資料をもとに整理。',
     links:[['参政党公開動画',youtube('Q9BmjdCUdNs')],['豊田議員の質疑から再生',house(56518,'15601.1')],['質疑の公開資料','https://note.com/sanseito_pr/n/n755edeace2f1']]
+  },
+  {
+    id:'numazaki-dental', date:'2026-11-11', committee:lower, member:'沼崎満子', themes:[10],
+    title:'歯科の再生医療とフッ素洗口液の規制',
+    summary:'歯科再生医療とフッ素洗口液の規制を取り上げた。同じ質疑では、放課後等デイサービスや障害福祉サービスの報酬改定にも触れた。',
+    note:'9時40分開始、約26分。公式録画の会派表記は「中道」。論点は字幕付き動画の公開資料をもとに整理。',
+    links:[['沼崎議員の質疑から再生',house(56518,'3618.3')],
+      ['字幕付き動画',youtube('btBK3glVHWs')],
+      ['動画の公開資料','https://note.com/kokkaimiyou7968/n/n28c4456f1d5c']]
   },
   {
     id:'hayashi', date:'2026-11-11', committee:lower, member:'林拓海', themes:[4,5],
