@@ -44,12 +44,14 @@ const questions = [
   },
   {
     id:'numazaki-dental', date:'2026-11-11', committee:lower, member:'沼崎満子', themes:[10],
-    title:'歯科の再生医療とフッ素洗口液の規制',
-    summary:'歯科再生医療とフッ素洗口液の規制を取り上げた。同じ質疑では、放課後等デイサービスや障害福祉サービスの報酬改定にも触れた。',
-    note:'9時40分開始、約26分。公式録画の会派表記は「中道」。論点は字幕付き動画の公開資料をもとに整理。',
+    title:'歯科再生医療とフッ化物洗口液の規制',
+    summary:'歯科再生医療とフッ化物洗口液の規制を取り上げた。フッ化ナトリウムなどのフッ化化合物を含む洗口液について、医薬部外品としての扱いが視聴時の確認ポイント。',
+    note:'9時40分開始、約26分。公式録画の会派表記は「中道」。論点は動画の公開資料と提供情報をもとに整理。医薬部外品に関する質問・答弁の詳細は確認中。',
     links:[['沼崎議員の質疑から再生',house(56518,'3618.3')],
       ['字幕付き動画',youtube('btBK3glVHWs')],
-      ['動画の公開資料','https://note.com/kokkaimiyou7968/n/n28c4456f1d5c']]
+      ['動画の公開資料','https://note.com/kokkaimiyou7968/n/n28c4456f1d5c'],
+      ['厚労省 フッ化物洗口の解説','https://kennet.mhlw.go.jp/information/information/teeth/h-02-009.html'],
+      ['PMDA 医薬部外品の承認制度','https://www.pmda.go.jp/review-services/drug-reviews/about-reviews/q-drugs/0006.html']]
   },
   {
     id:'hayashi', date:'2026-11-11', committee:lower, member:'林拓海', themes:[4,5],
